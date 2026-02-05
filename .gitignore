@@ -1,6 +1,9 @@
 dwl
+test_json
 *.o
 *-protocol.c
 *-protocol.h
 .ccls-cache
-config.h
+.cache/
+.clangd
+compile_commands.json
